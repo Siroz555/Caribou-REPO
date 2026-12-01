@@ -1,0 +1,437 @@
+{
+  "warps": [
+    "home",
+    "hub",
+    "museum",
+    "castle",
+    "crypt",
+    "crypts",
+    "da",
+    "elizabeth",
+    "wiz",
+    "stonks",
+    "village",
+    "tower",
+    "taylor",
+    "wizard",
+    "carnival",
+    "garden",
+    "dh",
+    "dhub",
+    "dungeon_hub",
+    "rift",
+    "barn",
+    "desert",
+    "farming",
+    "trap",
+    "trapper",
+    "glowing",
+    "arachne",
+    "spider",
+    "spiders",
+    "top",
+    "gold",
+    "deep",
+    "dwarves",
+    "mines",
+    "forge",
+    "nuc",
+    "nucleus",
+    "crystals",
+    "hollows",
+    "ch",
+    "cn",
+    "base",
+    "basecamp",
+    "camp",
+    "glacite",
+    "tunnel",
+    "tunnels",
+    "nest",
+    "park",
+    "howl",
+    "jungle",
+    "galatea",
+    "murk",
+    "murkwater",
+    "moonglade",
+    "loch",
+    "marsh",
+    "canyon",
+    "torrhus",
+    "springs",
+    "safari",
+    "nether",
+    "crimson",
+    "isle",
+    "scarleton",
+    "skull",
+    "smold",
+    "smoldering",
+    "wasteland",
+    "dragontail",
+    "kuudra",
+    "end",
+    "drag",
+    "dragons",
+    "dungeons",
+    "void",
+    "sepulture",
+    "jerry",
+    "winter",
+    "workshop",
+    "bayou",
+    "backwater",
+    "atoll",
+    "lotus"
+  ],
+  "abiphone_contacts": [
+    {
+      "name": "Agatha"
+    },
+    {
+      "name": "Alchemist"
+    },
+    {
+      "name": "Alda"
+    },
+    {
+      "name": "Alixer"
+    },
+    {
+      "name": "Anita"
+    },
+    {
+      "name": "Aranya"
+    },
+    {
+      "name": "Archie"
+    },
+    {
+      "name": "Bartender"
+    },
+    {
+      "name": "Bingo"
+    },
+    {
+      "name": "Blacksmith"
+    },
+    {
+      "name": "Brynmor"
+    },
+    {
+      "name": "Builder"
+    },
+    {
+      "name": "Bulvar"
+    },
+    {
+      "name": "Captain Ahone",
+      "callNames": [
+        "ahone"
+      ]
+    },
+    {
+      "name": "Carrolyn"
+    },
+    {
+      "name": "Clerk Seraphine",
+      "callNames": [
+        "clerk seraphine",
+        "seraphine"
+      ]
+    },
+    {
+      "name": "Crag",
+      "callNames": [
+        "kuudra"
+      ]
+    },
+    {
+      "name": "Dalir"
+    },
+    {
+      "name": "Dean"
+    },
+    {
+      "name": "Duncan"
+    },
+    {
+      "name": "Dusk"
+    },
+    {
+      "name": "Elizabeth",
+      "callNames": [
+        "community_shop",
+        "elizabeth"
+      ]
+    },
+    {
+      "name": "Einary"
+    },
+    {
+      "name": "Elle"
+    },
+    {
+      "name": "Fann"
+    },
+    {
+      "name": "Fear Mongerer",
+      "callNames": [
+        "fearmongerer",
+        "spooky"
+      ]
+    },
+    {
+      "name": "Fred",
+      "callNames": [
+        "forge",
+        "fred"
+      ]
+    },
+    {
+      "name": "Frozen Alex",
+      "callNames": [
+        "alex",
+        "frozen_alex"
+      ]
+    },
+    {
+      "name": "Gemma"
+    },
+    {
+      "name": "Geo",
+      "callNames": [
+        "gemstone",
+        "geo"
+      ]
+    },
+    {
+      "name": "George"
+    },
+    {
+      "name": "Hoppity"
+    },
+    {
+      "name": "Igrupan"
+    },
+    {
+      "name": "Jacob"
+    },
+    {
+      "name": "Jake"
+    },
+    {
+      "name": "Jax"
+    },
+    {
+      "name": "Jotraeline Greatforge",
+      "callNames": [
+        "jotraeline",
+        "drill_fuel_mechanic"
+      ]
+    },
+    {
+      "name": "Junker Joel",
+      "callNames": [
+        "joel",
+        "junker_joel"
+      ]
+    },
+    {
+      "name": "Kat"
+    },
+    {
+      "name": "Kiara"
+    },
+    {
+      "name": "Kaus"
+    },
+    {
+      "name": "Kysha",
+      "callNames": [
+        "fusion",
+        "kysha"
+      ]
+    },
+    {
+      "name": "Lumber Merchant",
+      "callNames": [
+        "lumber"
+      ]
+    },
+    {
+      "name": "Mad Redstone Engineer",
+      "callNames": [
+        "mad redstone engineer",
+        "redstone"
+      ]
+    },
+    {
+      "name": "Maddox the Slayer",
+      "callNames": [
+        "maddox",
+        "slayer"
+      ]
+    },
+    {
+      "name": "Malik"
+    },
+    {
+      "name": "Marigold"
+    },
+    {
+      "name": "Maxwell",
+      "callNames": [
+        "maxwell",
+        "thaumaturgist"
+      ]
+    },
+    {
+      "name": "Miria"
+    },
+    {
+      "name": "Moby"
+    },
+    {
+      "name": "Mort",
+      "callNames": [
+        "dungeon",
+        "mort",
+        "gatekeeper"
+      ]
+    },
+    {
+      "name": "Odger"
+    },
+    {
+      "name": "Ophelia"
+    },
+    {
+      "name": "Oringo"
+    },
+    {
+      "name": "Pablo"
+    },
+    {
+      "name": "Phillip"
+    },
+    {
+      "name": "Plumber Joe",
+      "callNames": [
+        "plumberjoe"
+      ]
+    },
+    {
+      "name": "Professor Wynd",
+      "callNames": [
+        "professor wynd",
+        "wynd"
+      ]
+    },
+    {
+      "name": "Queen Mismyla",
+      "callNames": [
+        "mismyla"
+      ]
+    },
+    {
+      "name": "Queen Nyx",
+      "callNames": [
+        "nyx"
+      ]
+    },
+    {
+      "name": "Roddy"
+    },
+    {
+      "name": "Rollim"
+    },
+    {
+      "name": "Rosemary"
+    },
+    {
+      "name": "Rusty",
+      "callNames": [
+        "rusty",
+        "janitor"
+      ]
+    },
+    {
+      "name": "Scott"
+    },
+    {
+      "name": "Shaggy"
+    },
+    {
+      "name": "Shifty"
+    },
+    {
+      "name": "Sirih"
+    },
+    {
+      "name": "Sirius"
+    },
+    {
+      "name": "Spider Tamer"
+    },
+    {
+      "name": "St. Jerry",
+      "callNames": [
+        "stjerry"
+      ]
+    },
+    {
+      "name": "Suus"
+    },
+    {
+      "name": "Talbot"
+    },
+    {
+      "name": "Taylor"
+    },
+    {
+      "name": "Ted"
+    },
+    {
+      "name": "Terry"
+    },
+    {
+      "name": "Tia the Fairy",
+      "callNames": [
+        "tia",
+        "fairy"
+      ]
+    },
+    {
+      "name": "Tomioka"
+    },
+    {
+      "name": "Tony"
+    },
+    {
+      "name": "Trevor"
+    },
+    {
+      "name": "Trinity"
+    },
+    {
+      "name": "Tyzzo"
+    },
+    {
+      "name": "Vincent"
+    },
+    {
+      "name": "Vulcan"
+    },
+    {
+      "name": "Walter"
+    },
+    {
+      "name": "Wool Weaver"
+    },
+    {
+      "name": "Zog"
+    }
+  ]
+}
