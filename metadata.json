@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "last_updated": "2026-12-01T14:23:34.381966+00:00Z",
+  "last_updated": "2026-12-01T14:25:31.360267+00:00Z",
   "files": {
     "data/legacy_hypixel_material.json": {
       "hash": "038dc666f90ee361764409258f02921afad4c6b982aeae9b9c493b0554a48f14",
@@ -11,8 +11,8 @@
       "size": 5905
     },
     "data/enchantments.json": {
-      "hash": "258ddf702f0a96c9287f85b0287f491e5aa82545b686f28c9b20c56099b29efb",
-      "size": 11146
+      "hash": "256ef22d6bb44f62dc0d034e94e6110f4a30351a804c9fa14f783a0f93993b58",
+      "size": 11237
     },
     "data/reforges.json": {
       "hash": "e0cc8c19a22a87f6b2135b54069b6d9e5e213b76e4d6d7bdafce2d83e62cd7e3",
