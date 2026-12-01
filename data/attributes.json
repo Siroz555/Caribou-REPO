@@ -912,6 +912,12 @@
     "skyBlockApiId": "SHARD_TITANOBOA"
   },
   {
+    "name": "Fragment Extract",
+    "shardName": "Packmaster",
+    "id": "L51",
+    "skyBlockApiId": "SHARD_PACKMASTER"
+  },
+  {
     "name": "Unique Bonus",
     "shardName": "Flora",
     "id": "L52",
