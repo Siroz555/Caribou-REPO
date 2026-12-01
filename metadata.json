@@ -1,26 +1,26 @@
 {
   "version": "1.2.0",
-  "last_updated": "2026-12-01T14:19:14.868028+00:00Z",
+  "last_updated": "2026-12-01T14:23:34.381966+00:00Z",
   "files": {
-    "data/enchantments.json": {
-      "hash": "258ddf702f0a96c9287f85b0287f491e5aa82545b686f28c9b20c56099b29efb",
-      "size": 11146
-    },
-    "data/attributes.json": {
-      "hash": "d3c8ca4adce11d0e7723cefb7afe300f18d9302d39b6dc41d2227ed308c9ec15",
-      "size": 39972
-    },
     "data/legacy_hypixel_material.json": {
       "hash": "038dc666f90ee361764409258f02921afad4c6b982aeae9b9c493b0554a48f14",
       "size": 13374
+    },
+    "data/misc.json": {
+      "hash": "624a8ed8dc5c7b61a8adea84441f472fbcfc98ffa1be30633888036ce3edac30",
+      "size": 5905
+    },
+    "data/enchantments.json": {
+      "hash": "258ddf702f0a96c9287f85b0287f491e5aa82545b686f28c9b20c56099b29efb",
+      "size": 11146
     },
     "data/reforges.json": {
       "hash": "e0cc8c19a22a87f6b2135b54069b6d9e5e213b76e4d6d7bdafce2d83e62cd7e3",
       "size": 5737
     },
-    "data/misc.json": {
-      "hash": "624a8ed8dc5c7b61a8adea84441f472fbcfc98ffa1be30633888036ce3edac30",
-      "size": 5905
+    "data/attributes.json": {
+      "hash": "5b3a889ff97b395ffd9ce66539a1030ee2c3b757a5cc718fade5f62d96c53133",
+      "size": 40101
     }
   }
 }
