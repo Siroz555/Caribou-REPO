@@ -44,6 +44,12 @@
     "goodLevel": 5
   },
   {
+    "id": "butcher",
+    "name": "Butcher",
+    "maxLevel": 7,
+    "goodLevel": 6
+  },
+  {
     "id": "caster",
     "name": "Caster",
     "maxLevel": 6,
